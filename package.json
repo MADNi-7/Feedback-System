@@ -1,0 +1,12 @@
+{
+  "name": "feedback-system",
+  "version": "1.0.0",
+  "description": "A simple feedback system where students can submit feedback forms for teachers, and teachers can view all feedbacks.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
